@@ -1,0 +1,85 @@
+{
+  "sanatcilar": [
+    {
+      "isim": "Leonardo da Vinci",
+      "dogum_yili": 1452,
+      "olum_yili": 1519,
+      "biyografi": "Rönesans döneminin en önemli dahi sanatçısı, bilim insanı ve mucidi."
+    },
+    {
+      "isim": "William-Adolphe Bouguereau",
+      "dogum_yili": 1825,
+      "olum_yili": 1905,
+      "biyografi": "Akademik resim sanatının 19. yüzyıldaki en büyük ustalarından biri."
+    },
+    {
+      "isim": "Vincent van Gogh",
+      "dogum_yili": 1853,
+      "olum_yili": 1890,
+      "biyografi": "Post-Empresyonizm'in en etkili ve duygusal ressamlarından biri."
+    },
+    {
+      "isim": "Michelangelo",
+      "dogum_yili": 1475,
+      "olum_yili": 1564,
+      "biyografi": "Yüksek Rönesans dönemi heykeltıraşı, ressamı ve mimarı."
+    },
+    {
+      "isim": "Osman Hamdi Bey",
+      "dogum_yili": 1842,
+      "olum_yili": 1910,
+      "biyografi": "Türk müzeciliğinin kurucusu, arkeolog ve Türk resim sanatının usta ismi."
+    },
+    {
+      "isim": "Edvard Munch",
+      "dogum_yili": 1863,
+      "olum_yili": 1944,
+      "biyografi": "Dışavurumculuk (Ekspresyonizm) akımının öncüsü Norveçli ressam."
+    }
+  ],
+  "tablolar": [
+    {
+      "eser_adi": "Mona Lisa",
+      "yapilis_yili": 1503,
+      "muze": "Louvre Müzesi, Paris",
+      "sanatci_id": "Leonardo da Vinci"
+    },
+    {
+      "eser_adi": "Son Akşam Yemeği",
+      "yapilis_yili": 1495,
+      "muze": "Santa Maria delle Grazie, Milano",
+      "sanatci_id": "Leonardo da Vinci"
+    },
+    {
+      "eser_adi": "Vénus Anadyomène",
+      "yapilis_yili": 1879,
+      "muze": "Özel Koleksiyon",
+      "sanatci_id": "William-Adolphe Bouguereau"
+    },
+    {
+      "eser_adi": "Yıldızlı Gece",
+      "yapilis_yili": 1889,
+      "muze": "MoMA, New York",
+      "sanatci_id": "Vincent van Gogh"
+    },
+    {
+      "eser_adi": "Adem'in Yaratılışı",
+      "yapilis_yili": 1512,
+      "muze": "Sistina Şapeli, Vatikan",
+      "sanatci_id": "Michelangelo"
+    },
+    {
+      "eser_adi": "Kaplumbağa Terbiyecisi",
+      "yapilis_yili": 1906,
+      "muze": "Pera Müzesi, İstanbul",
+      "sanatci_id": "Osman Hamdi Bey"
+    },
+    {
+      "eser_adi": "Çığlık",
+      "yapilis_yili": 1893,
+      "muze": "Ulusal Galeri, Oslo",
+      "sanatci_id": "Edvard Munch"
+    }
+  ],
+  "sorular": []
+}

@@ -1,0 +1,587 @@
+{
+  "istanbul_modern": [
+    "static/muzeler/istanbul_modern_galeri_1.jpg",
+    "static/muzeler/istanbul_modern_galeri_2.jpg",
+    "static/muzeler/istanbul_modern_galeri_3.png"
+  ],
+  "tr_adana": [
+    "static/muzeler/tr_adana_1.jpg",
+    "static/muzeler/tr_adana_2.jpg",
+    "static/muzeler/tr_adana_3.jpg"
+  ],
+  "tr_adiyaman": [
+    "static/muzeler/tr_adiyaman_galeri_1.jpg",
+    "static/muzeler/tr_adiyaman_galeri_2.jpg",
+    "static/muzeler/tr_adiyaman_galeri_3.jpg"
+  ],
+  "tr_afyon": [
+    "static/muzeler/tr_afyon_1.jpg",
+    "static/muzeler/tr_afyon_2.jpg",
+    "static/muzeler/tr_afyon_3.jpg"
+  ],
+  "tr_agri": [],
+  "tr_amasya": [
+    "static/muzeler/tr_amasya_1.jpg",
+    "static/muzeler/tr_amasya_2.jpg"
+  ],
+  "tr_ankara_am": [
+    "static/muzeler/tr_ankara_am_1.png",
+    "static/muzeler/tr_ankara_am_2.jpg",
+    "static/muzeler/tr_ankara_am_3.jpg"
+  ],
+  "tr_ankara_rh": [
+    "static/muzeler/tr_ankara_rh_1.jpg",
+    "static/muzeler/tr_ankara_rh_2.jpg",
+    "static/muzeler/tr_ankara_rh_3.jpg"
+  ],
+  "tr_antalya": [
+    "static/muzeler/tr_antalya_1.jpg",
+    "static/muzeler/tr_antalya_2.jpg",
+    "static/muzeler/tr_antalya_3.jpg"
+  ],
+  "tr_artvin": [],
+  "tr_aydin": [],
+  "tr_balikesir": [
+    "static/muzeler/tr_balikesir_galeri_1.jpg"
+  ],
+  "tr_bartin": [
+    "static/muzeler/tr_bartin_1.jpg",
+    "static/muzeler/tr_bartin_2.jpg",
+    "static/muzeler/tr_bartin_3.jpg"
+  ],
+  "tr_batman": [
+    "static/muzeler/tr_batman_1.jpg",
+    "static/muzeler/tr_batman_2.jpg",
+    "static/muzeler/tr_batman_3.jpg"
+  ],
+  "tr_bayburt": [],
+  "tr_bilecik": [],
+  "tr_bitlis": [],
+  "tr_bolu": [
+    "static/muzeler/tr_bolu_galeri_1.jpg"
+  ],
+  "tr_burdur": [],
+  "tr_bursa": [],
+  "tr_canakkale": [],
+  "tr_cankiri": [],
+  "tr_corum": [
+    "static/muzeler/tr_corum_1.jpg"
+  ],
+  "tr_denizli": [],
+  "tr_diyarbakir": [],
+  "tr_duzce": [],
+  "tr_edirne": [],
+  "tr_elazig": [],
+  "tr_erzincan": [],
+  "tr_erzurum": [],
+  "tr_eskisehir": [],
+  "tr_gaziantep": [
+    "static/muzeler/tr_gaziantep_galeri_1.jpg",
+    "static/muzeler/tr_gaziantep_galeri_2.jpg",
+    "static/muzeler/tr_gaziantep_galeri_3.jpg"
+  ],
+  "tr_giresun": [
+    "static/muzeler/tr_giresun_galeri_1.jpg",
+    "static/muzeler/tr_giresun_galeri_2.jpg",
+    "static/muzeler/tr_giresun_galeri_3.jpg"
+  ],
+  "tr_gumushane": [],
+  "tr_hakkari": [],
+  "tr_hatay": [],
+  "tr_isparta": [],
+  "istanbul_resim_heykel": [],
+  "tr_izmir_arkeoloji": [],
+  "tr_izmir_arkas": [],
+  "tr_kahramanmaras": [],
+  "tr_karabuk": [
+    "static/muzeler/tr_karabuk_galeri_1.jpg",
+    "static/muzeler/tr_karabuk_galeri_2.jpg",
+    "static/muzeler/tr_karabuk_galeri_3.jpg"
+  ],
+  "tr_karaman": [],
+  "tr_kars": [],
+  "tr_kastamonu": [],
+  "tr_kayseri": [],
+  "tr_kirikkale": [],
+  "tr_kirklareli": [
+    "static/muzeler/tr_kirklareli_1.jpg",
+    "static/muzeler/tr_kirklareli_2.jpg",
+    "static/muzeler/tr_kirklareli_3.jpg"
+  ],
+  "tr_kirsehir": [],
+  "tr_kilis": [],
+  "tr_kocaeli": [
+    "static/muzeler/tr_kocaeli_1.jpg",
+    "static/muzeler/tr_kocaeli_2.jpg",
+    "static/muzeler/tr_kocaeli_3.jpg"
+  ],
+  "tr_konya": [],
+  "tr_kutahya": [
+    "static/muzeler/tr_kutahya_1.jpg",
+    "static/muzeler/tr_kutahya_2.jpg",
+    "static/muzeler/tr_kutahya_3.jpg"
+  ],
+  "tr_malatya": [],
+  "tr_manisa": [],
+  "tr_mardin": [
+    "static/muzeler/tr_mardin_1.jpg",
+    "static/muzeler/tr_mardin_2.jpg",
+    "static/muzeler/tr_mardin_3.jpg"
+  ],
+  "tr_mersin": [
+    "static/muzeler/tr_mersin_1.jpg",
+    "static/muzeler/tr_mersin_2.jpg",
+    "static/muzeler/tr_mersin_3.jpg"
+  ],
+  "tr_mugla": [
+    "static/muzeler/tr_mugla_1.jpg"
+  ],
+  "tr_mus": [],
+  "tr_nevsehir": [
+    "static/muzeler/tr_nevsehir_1.jpg",
+    "static/muzeler/tr_nevsehir_2.jpg",
+    "static/muzeler/tr_nevsehir_3.jpg"
+  ],
+  "tr_nigde": [
+    "static/muzeler/tr_nigde_1.jpg"
+  ],
+  "tr_ordu": [],
+  "tr_osmaniye": [
+    "static/muzeler/tr_osmaniye_1.jpg",
+    "static/muzeler/tr_osmaniye_2.jpg",
+    "static/muzeler/tr_osmaniye_3.jpg"
+  ],
+  "tr_rize": [],
+  "tr_sakarya": [],
+  "tr_samsun": [
+    "static/muzeler/tr_samsun_1.jpg",
+    "static/muzeler/tr_samsun_2.jpg",
+    "static/muzeler/tr_samsun_3.jpg"
+  ],
+  "tr_siirt": [],
+  "tr_sinop": [
+    "static/muzeler/tr_sinop_1.jpg",
+    "static/muzeler/tr_sinop_2.jpg",
+    "static/muzeler/tr_sinop_3.jpg"
+  ],
+  "tr_sivas": [
+    "static/muzeler/tr_sivas_1.jpg",
+    "static/muzeler/tr_sivas_2.jpg",
+    "static/muzeler/tr_sivas_3.jpg"
+  ],
+  "tr_sanliurfa": [],
+  "tr_sirnak": [],
+  "tr_tekirdag": [
+    "static/muzeler/tr_tekirdag_1.jpg",
+    "static/muzeler/tr_tekirdag_2.jpg",
+    "static/muzeler/tr_tekirdag_3.jpg"
+  ],
+  "tr_tokat": [],
+  "tr_trabzon": [
+    "static/muzeler/tr_trabzon_1.jpg"
+  ],
+  "tr_tunceli": [
+    "static/muzeler/tr_tunceli_galeri_1.jpg"
+  ],
+  "tr_usak": [
+    "static/muzeler/tr_usak_1.jpg",
+    "static/muzeler/tr_usak_2.jpg",
+    "static/muzeler/tr_usak_3.jpg"
+  ],
+  "tr_van": [
+    "static/muzeler/tr_van_1.jpg",
+    "static/muzeler/tr_van_2.jpg",
+    "static/muzeler/tr_van_3.jpg"
+  ],
+  "tr_yalova": [],
+  "tr_yozgat": [
+    "static/muzeler/tr_yozgat_1.png",
+    "static/muzeler/tr_yozgat_2.png",
+    "static/muzeler/tr_yozgat_3.jpg"
+  ],
+  "tr_zonguldak": [],
+  "van_gogh": [
+    "static/muzeler/van_gogh_ic_1.jpg",
+    "static/muzeler/van_gogh_ic_2.jpg",
+    "static/muzeler/van_gogh_ic_3.jpg"
+  ],
+  "uffizi": [],
+  "arte_antiga": [],
+  "assisi_san_francesco": [],
+  "aziz_john_katedrali": [],
+  "capitol_muzesi": [],
+  "doge_sarayi": [],
+  "fitzwilliam": [],
+  "galleria_arte_moderna_milano": [],
+  "galleria_nazionale_parma": [],
+  "granada_kraliyet_sapeli": [],
+  "groeningemuseum": [],
+  "j_paul_getty": [],
+  "krakow_ulusal": [],
+  "lady_lever": [],
+  "lazaro_galdiano": [],
+  "leopold_muzesi": [],
+  "ludovisi_villasi": [],
+  "lyon_guzel_sanatlar": [],
+  "macerata_musei": [],
+  "manchester_sanat": [],
+  "masaccio_museum": [],
+  "museo_correr": [],
+  "museo_poldi_pezzoli": [],
+  "museum_of_montserrat": [],
+  "petit_palais": [],
+  "nancy_guzel_sanatlar": [],
+  "napoli_katedrali": [],
+  "tokyo_national": [],
+  "kyoto_national": [],
+ "yd_louvre": [
+    "static/muzeler/Louvre.jpg",
+    "static/muzeler/Louvre2.jpg",
+    "static/muzeler/Louvre3.jpg"
+  ],
+  "yd_british_museum": [
+    "static/muzeler/yd_british_museum_galeri_1.jpg",
+    "static/muzeler/yd_british_museum_galeri_2.jpg",
+    "static/muzeler/yd_british_museum_galeri_3.jpg"
+  ],
+  "yd_prado": [
+    "static/muzeler/yd_prado_galeri_1.jpg",
+    "static/muzeler/yd_prado_galeri_2.jpg",
+    "static/muzeler/yd_prado_galeri_3.jpg"
+  ],
+  "yd_moma": [
+    "static/muzeler/yd_moma_galeri_1.jpg",
+    "static/muzeler/yd_moma_galeri_2.jpg",
+    "static/muzeler/yd_moma_galeri_3.jpg"
+  ],
+  "yd_orsay": [
+    "static/muzeler/yd_orsay_galeri_1.jpg",
+    "static/muzeler/yd_orsay_galeri_2.jpg",
+    "static/muzeler/yd_orsay_galeri_3.jpg"
+  ],
+  "yd_national_gallery": [
+    "static/muzeler/yd_national_gallery_galeri_1.jpg",
+    "static/muzeler/yd_national_gallery_galeri_2.jpg",
+    "static/muzeler/yd_national_gallery_galeri_3.jpg"
+  ],
+  "yd_met": [
+    "static/muzeler/yd_met_galeri_1.jpg",
+    "static/muzeler/yd_met_galeri_2.jpg",
+    "static/muzeler/yd_met_galeri_3.jpg"
+  ],
+  "yd_san_zeno": [
+    "static/muzeler/yd_san_zeno_galeri_1.jpg",
+    "static/muzeler/yd_san_zeno_galeri_2.jpg",
+    "static/muzeler/yd_san_zeno_galeri_3.jpg"
+  ],
+  "yd_lacma": [
+    "static/muzeler/yd_lacma_galeri_1.jpg",
+    "static/muzeler/yd_lacma_galeri_2.jpg",
+    "static/muzeler/yd_lacma_galeri_3.jpg"
+  ],
+  "yd_accademia": [
+    "static/muzeler/yd_accademia_galeri_1.jpg",
+    "static/muzeler/yd_accademia_galeri_2.jpg",
+    "static/muzeler/yd_accademia_galeri_3.jpg"
+  ],
+  "yd_albino_luciani": [
+    "static/muzeler/yd_albino_luciani_galeri_1.jpg",
+    "static/muzeler/yd_albino_luciani_galeri_2.jpg",
+    "static/muzeler/yd_albino_luciani_galeri_3.jpg"
+  ],
+  "yd_alte_nationalgalerie": [
+    "static/muzeler/yd_alte_nationalgalerie_galeri_1.jpg",
+    "static/muzeler/yd_alte_nationalgalerie_galeri_2.jpg",
+    "static/muzeler/yd_alte_nationalgalerie_galeri_3.jpg"
+  ],
+  "yd_anvers_kraliyet": [
+    "static/muzeler/yd_anvers_kraliyet_galeri_1.jpg",
+    "static/muzeler/yd_anvers_kraliyet_galeri_2.jpg",
+    "static/muzeler/yd_anvers_kraliyet_galeri_3.jpg"
+  ],
+  "yd_art_institute_chicago": [
+    "static/muzeler/yd_art_institute_chicago_galeri_1.jpg",
+    "static/muzeler/yd_art_institute_chicago_galeri_2.jpg",
+    "static/muzeler/yd_art_institute_chicago_galeri_3.jpg"
+  ],
+  "yd_ashmolean": [
+    "static/muzeler/yd_ashmolean_galeri_1.jpg",
+    "static/muzeler/yd_ashmolean_galeri_2.jpg",
+    "static/muzeler/yd_ashmolean_galeri_3.jpg"
+  ],
+  "yd_asolo_duomo": [
+    "static/muzeler/yd_asolo_duomo_galeri_1.jpg",
+    "static/muzeler/yd_asolo_duomo_galeri_2.jpg",
+    "static/muzeler/yd_asolo_duomo_galeri_3.jpg"
+  ],
+  "yd_baltimore_sanat": [
+    "static/muzeler/yd_baltimore_sanat_galeri_1.jpg",
+    "static/muzeler/yd_baltimore_sanat_galeri_2.jpg",
+    "static/muzeler/yd_baltimore_sanat_galeri_3.jpg"
+  ],
+  "yd_bavarian_state": [
+    "static/muzeler/yd_bavarian_state_galeri_1.jpg",
+    "static/muzeler/yd_bavarian_state_galeri_2.jpg",
+    "static/muzeler/yd_bavarian_state_galeri_3.jpg"
+  ],
+  "yd_borghese": [
+    "static/muzeler/yd_borghese_galeri_1.jpg",
+    "static/muzeler/yd_borghese_galeri_2.jpg",
+    "static/muzeler/yd_borghese_galeri_3.jpg"
+  ],
+  "yd_boston_guzel_sanatlar": [
+    "static/muzeler/yd_boston_guzel_sanatlar_galeri_1.jpg",
+    "static/muzeler/yd_boston_guzel_sanatlar_galeri_2.jpg",
+    "static/muzeler/yd_boston_guzel_sanatlar_galeri_3.jpg"
+  ],
+  "yd_christ_church": [
+    "static/muzeler/yd_christ_church_galeri_1.jpg",
+    "static/muzeler/yd_christ_church_galeri_2.png",
+    "static/muzeler/yd_christ_church_galeri_3.jpg"
+  ],
+  "yd_saints_nazarius_celsus": [
+    "static/muzeler/yd_saints_nazarius_celsus_galeri_1.jpg",
+    "static/muzeler/yd_saints_nazarius_celsus_galeri_2.jpg",
+    "static/muzeler/yd_saints_nazarius_celsus_galeri_3.jpg"
+  ],
+  "yd_santo_tome": [
+    "static/muzeler/yd_santo_tome_galeri_1.jpg",
+    "static/muzeler/yd_santo_tome_galeri_2.jpg",
+    "static/muzeler/yd_santo_tome_galeri_3.jpg"
+  ],
+  "yd_citta_di_castello": [
+    "static/muzeler/yd_citta_di_castello_galeri_1.jpg",
+    "static/muzeler/yd_citta_di_castello_galeri_2.jpg",
+    "static/muzeler/yd_citta_di_castello_galeri_3.jpg"
+  ],
+  "yd_citta_della_pieve": [
+    "static/muzeler/yd_citta_della_pieve_galeri_1.jpg",
+    "static/muzeler/yd_citta_della_pieve_galeri_2.jpg"
+  ],
+  "yd_cleveland_museum": [
+    "static/muzeler/yd_cleveland_museum_galeri_1.jpg",
+    "static/muzeler/yd_cleveland_museum_galeri_2.jpg",
+    "static/muzeler/yd_cleveland_museum_galeri_3.jpg"
+  ],
+  "yd_conde_museum": [
+    "static/muzeler/yd_conde_museum_galeri_1.jpg",
+    "static/muzeler/yd_conde_museum_galeri_2.jpg",
+    "static/muzeler/yd_conde_museum_galeri_3.jpg"
+  ],
+  "yd_courtauld_gallery": [
+    "static/muzeler/yd_courtauld_gallery_galeri_1.jpg",
+    "static/muzeler/yd_courtauld_gallery_galeri_2.jpg",
+    "static/muzeler/yd_courtauld_gallery_galeri_3.jpg"
+  ],
+  "yd_czartoryski_muzesi": [
+    "static/muzeler/yd_czartoryski_muzesi_galeri_1.jpg",
+    "static/muzeler/yd_czartoryski_muzesi_galeri_2.jpg",
+    "static/muzeler/yd_czartoryski_muzesi_galeri_3.jpg"
+  ],
+  "yd_el_escorial": [
+    "static/muzeler/yd_el_escorial_galeri_1.jpg",
+    "static/muzeler/yd_el_escorial_galeri_2.jpg",
+    "static/muzeler/yd_el_escorial_galeri_3.jpg"
+  ],
+  "yd_hermitage": [
+    "static/muzeler/yd_hermitage_galeri_1.jpg",
+    "static/muzeler/yd_hermitage_galeri_2.jpg",
+    "static/muzeler/yd_hermitage_galeri_3.jpg"
+  ],
+  "yd_frari_bazilikasi": [
+    "static/muzeler/yd_frari_bazilikasi_galeri_1.jpg",
+    "static/muzeler/yd_frari_bazilikasi_galeri_2.jpg",
+    "static/muzeler/yd_frari_bazilikasi_galeri_3.jpg"
+  ],
+  "yd_frick_collection": [
+    "static/muzeler/yd_frick_collection_galeri_1.jpg",
+    "static/muzeler/yd_frick_collection_galeri_2.jpg",
+    "static/muzeler/yd_frick_collection_galeri_3.jpg"
+  ],
+  "yd_galleria_marche": [
+    "static/muzeler/yd_galleria_marche_galeri_1.jpg",
+    "static/muzeler/yd_galleria_marche_galeri_2.jpg",
+    "static/muzeler/yd_galleria_marche_galeri_3.jpg"
+  ],
+  "yd_galleria_palatina": [
+    "static/muzeler/yd_galleria_palatina_galeri_1.jpg",
+    "static/muzeler/yd_galleria_palatina_galeri_2.jpg",
+    "static/muzeler/yd_galleria_palatina_galeri_3.jpg"
+  ],
+  "yd_galleria_sicilia": [
+    "static/muzeler/yd_galleria_sicilia_galeri_1.jpg",
+    "static/muzeler/yd_galleria_sicilia_galeri_2.jpg",
+    "static/muzeler/yd_galleria_sicilia_galeri_3.jpg"
+  ],
+  "yd_gemaldegalerie": [
+    "static/muzeler/yd_gemaldegalerie_galeri_1.jpg",
+    "static/muzeler/yd_gemaldegalerie_galeri_2.jpg",
+    "static/muzeler/yd_gemaldegalerie_galeri_3.jpg"
+  ],
+  "yd_gent_guzel_sanatlar": [
+    "static/muzeler/yd_gent_guzel_sanatlar_galeri_1.jpg",
+    "static/muzeler/yd_gent_guzel_sanatlar_galeri_2.jpg",
+    "static/muzeler/yd_gent_guzel_sanatlar_galeri_3.jpg"
+  ],
+  "yd_gonzaga_collection": [
+    "static/muzeler/yd_gonzaga_collection_galeri_1.jpg",
+    "static/muzeler/yd_gonzaga_collection_galeri_2.jpg",
+    "static/muzeler/yd_gonzaga_collection_galeri_3.jpg"
+  ],
+  "yd_grimani_santa_maria_formosa": [
+    "static/muzeler/yd_grimani_santa_maria_formosa_galeri_1.jpg",
+    "static/muzeler/yd_grimani_santa_maria_formosa_galeri_2.jpg",
+    "static/muzeler/yd_grimani_santa_maria_formosa_galeri_3.jpg"
+  ],
+  "yd_budapeste_guzel_sanatlar": [
+    "static/muzeler/yd_budapeste_guzel_sanatlar_galeri_1.jpg",
+    "static/muzeler/yd_budapeste_guzel_sanatlar_galeri_2.jpg",
+    "static/muzeler/yd_budapeste_guzel_sanatlar_galeri_3.jpg"
+  ],
+  "yd_heritage_malta": [
+    "static/muzeler/yd_heritage_malta_galeri_1.jpg",
+    "static/muzeler/yd_heritage_malta_galeri_2.jpg",
+    "static/muzeler/yd_heritage_malta_galeri_3.jpg"
+  ],
+  "yd_herzog_anton_ulrich": [
+    "static/muzeler/yd_herzog_anton_ulrich_galeri_1.jpg",
+    "static/muzeler/yd_herzog_anton_ulrich_galeri_2.jpg",
+    "static/muzeler/yd_herzog_anton_ulrich_galeri_3.jpg"
+  ],
+  "yd_huntington_kutuphanesi": [
+    "static/muzeler/yd_huntington_kutuphanesi_galeri_1.jpg",
+    "static/muzeler/yd_huntington_kutuphanesi_galeri_2.jpg",
+    "static/muzeler/yd_huntington_kutuphanesi_galeri_3.jpg"
+  ],
+  "yd_keble_kolej_oxford": [
+    "static/muzeler/yd_keble_kolej_oxford_galeri_1.jpg",
+    "static/muzeler/yd_keble_kolej_oxford_galeri_2.jpg",
+    "static/muzeler/yd_keble_kolej_oxford_galeri_3.jpg"
+  ],
+  "yd_kelvingrove": [
+    "static/muzeler/yd_kelvingrove_galeri_1.jpg",
+    "static/muzeler/yd_kelvingrove_galeri_2.jpg",
+    "static/muzeler/yd_kelvingrove_galeri_3.jpg"
+  ],
+  "yd_kimbell_sanat": [
+    "static/muzeler/yd_kimbell_sanat_galeri_1.jpg",
+    "static/muzeler/yd_kimbell_sanat_galeri_2.jpg",
+    "static/muzeler/yd_kimbell_sanat_galeri_3.jpg"
+  ],
+  "yd_kralice_sofia": [
+    "static/muzeler/yd_kralice_sofia_galeri_1.jpg",
+    "static/muzeler/yd_kralice_sofia_galeri_2.png",
+    "static/muzeler/yd_kralice_sofia_galeri_3.jpg"
+  ],
+  "yd_kroller_muller": [
+    "static/muzeler/yd_kroller_muller_galeri_1.jpg",
+    "static/muzeler/yd_kroller_muller_galeri_2.jpg",
+    "static/muzeler/yd_kroller_muller_galeri_3.jpg"
+  ],
+  "yd_kunsthalle_hamburg": [
+    "static/muzeler/yd_kunsthalle_hamburg_galeri_1.jpg",
+    "static/muzeler/yd_kunsthalle_hamburg_galeri_2.jpg",
+    "static/muzeler/yd_kunsthalle_hamburg_galeri_3.jpg"
+  ],
+  "yd_rijksmuseum": [
+    "static/muzeler/yd_rijksmuseum_galeri_1.jpg",
+    "static/muzeler/yd_rijksmuseum_galeri_2.jpg",
+    "static/muzeler/yd_rijksmuseum_galeri_3.jpg"
+  ],
+  "yd_messina": [
+    "static/muzeler/yd_messina_galeri_1.jpg",
+    "static/muzeler/yd_messina_galeri_2.jpg",
+    "static/muzeler/yd_messina_galeri_3.jpg"
+  ],
+  "yd_abbots_palace": [
+    "static/muzeler/yd_abbots_palace_galeri_1.jpg",
+    "static/muzeler/yd_abbots_palace_galeri_2.jpg"
+  ],
+  "yd_allentown_art": [
+    "static/muzeler/yd_allentown_art_galeri_1.jpg",
+    "static/muzeler/yd_allentown_art_galeri_2.jpg",
+    "static/muzeler/yd_allentown_art_galeri_3.jpg"
+  ],
+  "yd_alte_pinakothek": [
+    "static/muzeler/yd_alte_pinakothek_galeri_1.jpg",
+    "static/muzeler/yd_alte_pinakothek_galeri_2.jpg",
+    "static/muzeler/yd_alte_pinakothek_galeri_3.jpg"
+  ],
+  "yd_andrew_w_mellon": [
+    "static/muzeler/yd_andrew_w_mellon_galeri_1.jpg",
+    "static/muzeler/yd_andrew_w_mellon_galeri_2.jpg",
+    "static/muzeler/yd_andrew_w_mellon_galeri_3.jpg"
+  ],
+  "yd_detroit_institute": [
+    "static/muzeler/yd_detroit_institute_galeri_1.jpg"
+  ],
+  "yd_doria_pamphilj": [
+    "static/muzeler/yd_doria_pamphilj_galeri_1.jpg",
+    "static/muzeler/yd_doria_pamphilj_galeri_2.jpg",
+    "static/muzeler/yd_doria_pamphilj_galeri_3.jpg"
+  ],
+  "yd_exton_hall": [
+    "static/muzeler/yd_exton_hall_galeri_1.jpg",
+    "static/muzeler/yd_exton_hall_galeri_2.jpg"
+  ],
+  "yd_finlandiya_ulusal": [
+    "static/muzeler/yd_finlandiya_ulusal_galeri_1.jpg",
+    "static/muzeler/yd_finlandiya_ulusal_galeri_2.jpg",
+    "static/muzeler/yd_finlandiya_ulusal_galeri_3.jpg"
+  ],
+  "yd_kunsthistorisches": [
+    "static/muzeler/yd_kunsthistorisches_galeri_1.jpg",
+    "static/muzeler/yd_kunsthistorisches_galeri_2.jpg",
+    "static/muzeler/yd_kunsthistorisches_galeri_3.jpg"
+  ],
+  "yd_kunstmuseum_basel": [
+    "static/muzeler/yd_kunstmuseum_basel_galeri_1.jpg",
+    "static/muzeler/yd_kunstmuseum_basel_galeri_2.jpg",
+    "static/muzeler/yd_kunstmuseum_basel_galeri_3.jpg"
+  ],
+  "yd_minneapolis_institute": [
+    "static/muzeler/yd_minneapolis_institute_galeri_1.jpg",
+    "static/muzeler/yd_minneapolis_institute_galeri_2.jpg",
+    "static/muzeler/yd_minneapolis_institute_galeri_3.jpg"
+  ],
+  "yd_munich_central_collecting": [
+    "static/muzeler/yd_munich_central_collecting_galeri_1.jpg",
+    "static/muzeler/yd_munich_central_collecting_galeri_2.jpg",
+    "static/muzeler/yd_munich_central_collecting_galeri_3.jpg"
+  ],
+  "yd_museo_arte_de_ponce": [
+    "static/muzeler/yd_museo_arte_de_ponce_galeri_1.jpg",
+    "static/muzeler/yd_museo_arte_de_ponce_galeri_2.jpg",
+    "static/muzeler/yd_museo_arte_de_ponce_galeri_3.jpg"
+  ],
+  "yd_museo_degli_innocenti": [
+    "static/muzeler/yd_museo_degli_innocenti_galeri_1.jpg",
+    "static/muzeler/yd_museo_degli_innocenti_galeri_2.jpg",
+    "static/muzeler/yd_museo_degli_innocenti_galeri_3.jpg"
+  ],
+  "yd_museo_capodimonte": [
+    "static/muzeler/yd_museo_capodimonte_galeri_1.jpg",
+    "static/muzeler/yd_museo_capodimonte_galeri_2.jpg",
+    "static/muzeler/yd_museo_capodimonte_galeri_3.jpg"
+  ],
+  "yd_museo_diocesano_santo_stefano": [
+    "static/muzeler/yd_museo_diocesano_santo_stefano_galeri_1.jpg",
+    "static/muzeler/yd_museo_diocesano_santo_stefano_galeri_2.jpg",
+    "static/muzeler/yd_museo_diocesano_santo_stefano_galeri_3.jpg"
+  ],
+  "yd_museum_der_bildenden_kunste": [
+    "static/muzeler/yd_museum_der_bildenden_kunste_galeri_1.jpg",
+    "static/muzeler/yd_museum_der_bildenden_kunste_galeri_2.jpg",
+    "static/muzeler/yd_museum_der_bildenden_kunste_galeri_3.jpg"
+  ],
+  "yd_marmottan_monet": [
+    "static/muzeler/yd_marmottan_monet_galeri_1.jpg",
+    "static/muzeler/yd_marmottan_monet_galeri_2.jpg",
+    "static/muzeler/yd_marmottan_monet_galeri_3.jpg"
+  ],
+  "yd_beaux_arts_de_rouen": [
+    "static/muzeler/yd_beaux_arts_de_rouen_galeri_1.jpg",
+    "static/muzeler/yd_beaux_arts_de_rouen_galeri_2.jpg",
+    "static/muzeler/yd_beaux_arts_de_rouen_galeri_3.jpg"
+  ]
+}
