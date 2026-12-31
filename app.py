@@ -357,7 +357,6 @@ else:
   if st.session_state["sayfa"] != "eser_detay":
     st.session_state["son_liste_sayfasi"] = st.session_state["sayfa"]
 
-  st.caption(f"DEBUG sayfa={st.session_state.get('sayfa')} kullanici={aktif_kullanici}")
   render_fn = SAYFA_RENDERLARI.get(st.session_state["sayfa"], render_anasayfa)
   try:
     render_fn()
