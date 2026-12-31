@@ -29,7 +29,9 @@ def sifre_ozeti(sifre: str) -> str:
 
 
 def baglanti_kur():
-  return sqlite3.connect(VERITABANI_YOLU)
+  return sqlite3.connect(
+      VERITABANI_YOLU, timeout=30, check_same_thread=False
+  )
 
 
 def tablo_olustur():
