@@ -2,6 +2,8 @@ import base64
 import json
 import os
 import sqlite3
+import subprocess
+import sys
 import streamlit as st
 from akimlar import render_akimlar
 from anasayfa import render_anasayfa
@@ -42,6 +44,15 @@ GECIS_BUTONLARI = [
     ("z", "gecis_sozluk", "sozluk"),
     ("y", "gecis_ayarlar", "ayarlar"),
 ]
+
+if os.environ.get("STREAMLIT_RUN_GUARD") != "1":
+  env = os.environ.copy()
+  env["STREAMLIT_RUN_GUARD"] = "1"
+  env["STREAMLIT_SERVER_ENABLE_STATIC_SERVING"] = "true"
+  sonuc = subprocess.run(
+      [sys.executable, "-m", "streamlit", "run", __file__], env=env, check=False
+  )
+  sys.exit(sonuc.returncode)
 
 st.set_page_config(
     page_title="Sanat Pusulası",
@@ -362,4 +373,3 @@ else:
     render_fn()
   except Exception as exc:
     st.error(f"Sayfa yüklenirken hata oluştu: {exc}")
-    st.exception(exc)

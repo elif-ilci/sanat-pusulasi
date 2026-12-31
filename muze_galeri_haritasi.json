@@ -1,9 +1,9 @@
 {
-  "istanbul_modern": [
-    "static/muzeler/istanbul_modern_galeri_1.jpg",
-    "static/muzeler/istanbul_modern_galeri_2.jpg",
-    "static/muzeler/istanbul_modern_galeri_3.png"
-  ],
+ "istanbul_modern": [
+  "assets/istanbulModern.jpg",
+  "assets/istanbulModern2.jpg",
+  "assets/istanbulModern3.jpg"
+],
   "tr_adana": [
     "static/muzeler/tr_adana_1.jpg",
     "static/muzeler/tr_adana_2.jpg",
@@ -25,10 +25,10 @@
     "static/muzeler/tr_amasya_2.jpg"
   ],
   "tr_ankara_am": [
-    "static/muzeler/tr_ankara_am_1.png",
-    "static/muzeler/tr_ankara_am_2.jpg",
-    "static/muzeler/tr_ankara_am_3.jpg"
-  ],
+  "assets/AnadoluMedeniyet.jpg",
+  "assets/AnadoluMedeniyet1.jpg",
+  "assets/AnadoluMedeniyet2.jpg"
+],
   "tr_ankara_rh": [
     "static/muzeler/tr_ankara_rh_1.jpg",
     "static/muzeler/tr_ankara_rh_2.jpg",
